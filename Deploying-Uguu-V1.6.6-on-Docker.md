@@ -18,7 +18,7 @@ This file is located at `src/config.json`
 
 * `pages` what pages to compile from the templates.
 * `max_upload_size` default is 128, the max file size which an user can upload in MB.
-* `expireTime` e.g 24H, set this to match your expire time.
+* `expireTime` e.g 24 (as in 24 hours), set this to match your expire time.
 * `siteName` the name of your site, e.g SuperKawaiiHost. This will appear in the browser title and on several places on the website. If you changed the expire time remember to change that here as well.
 * `subTitle` site subtitle.
 * `DOMAIN` the domain to your site e.g SuperKawaiiHost.com.
