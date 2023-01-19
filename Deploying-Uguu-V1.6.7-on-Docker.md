@@ -54,7 +54,7 @@ This file is located at `src/config.json`
 
 
 ### Installation
-1. Navigate to the Uguu folder base path, e.g `/home/john/uguu-1.6.6/`
+1. Navigate to the Uguu folder base path, e.g `/home/john/uguu-1.6.7/`
 2. Run `npm install`
 3. Run `make build-container`
 4. Run `make run-container`
