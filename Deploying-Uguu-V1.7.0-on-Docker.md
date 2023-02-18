@@ -17,6 +17,7 @@ The templates are located in `src/templates` and can be edited to your liking.
 This file is located at `src/config.json`
 
 * `pages` what pages to compile from the templates.
+* `DEBUG` shows errors beyond the "servers error" message, should only be enabled for debugging and not in production.
 * `max_upload_size` default is 128, the max file size which an user can upload in MB.
 * `expireTime` e.g 24 (as in 24 hours), set this to match your expire time.
 * `siteName` the name of your site, e.g SuperKawaiiHost. This will appear in the browser title and on several places on the website. If you changed the expire time remember to change that here as well.
@@ -54,7 +55,7 @@ This file is located at `src/config.json`
 
 
 ### Installation
-1. Navigate to the Uguu folder base path, e.g `/home/john/uguu-1.6.7/`
+1. Navigate to the Uguu folder base path, e.g `/home/john/uguu-1.7.0/`
 2. Run `npm install`
 3. Run `make build-container`
 4. Run `make run-container`
