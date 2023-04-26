@@ -36,7 +36,7 @@ This file is located at `src/config.json`
 * `kofiUrl` your Ko-Fi donation URL. This can be ignored if the donations banner isn't enabled. or if you don't want to enable that method of donating.
 * `malwareBanner` true/false depending if you want to compile the malware banner.
 * `DB_MODE` set this to sqlite.
-* `DB_PATH` set this to /var/www/db/uguuDB.sq3.
+* `DB_PATH` set this to /var/www/db/uguu.sq3.
 * `DB_USER` leave this as NULL if you are using SQLite.
 * `DB_PASS` leave this as NULL if you are using SQLite.
 * `LOG_IP` default is false seeing as Uguu is made to be privacy aware, if you want you can turn this on and the IP of the uploaded file will be stored in the DB.
@@ -55,7 +55,7 @@ This file is located at `src/config.json`
 
 
 ### Installation
-1. Navigate to the Uguu folder base path, e.g `/home/john/uguu-1.7.0/`
+1. Navigate to the Uguu folder base path, e.g `/home/john/uguu-1.7.1/`
 2. Run `npm install`
 3. Run `make build-container`
 4. Run `make run-container`
