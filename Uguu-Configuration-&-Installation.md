@@ -8,7 +8,7 @@ This page contains documentation about Uguu V1.7.4. If you want instructions on 
 ### Software
 * Debian 11 or newer
 * Nginx
-* PHP/PHP-FPM-8.1 or newer (if PHP8.1 is missing you can install it by following this [this guide](https://computingforgeeks.com/how-to-install-php-on-debian-linux-2/).
+* PHP/PHP-FPM-8.1 or newer (if PHP8.1 is missing you can install it by following this [this guide](https://computingforgeeks.com/how-to-install-php-on-debian-linux-2/)).
 * Git
 * SQLite3 (also supports MySQL & PostgreSQL)
 * NodeJS & NPM
