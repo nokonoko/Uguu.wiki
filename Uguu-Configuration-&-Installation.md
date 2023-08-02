@@ -292,3 +292,6 @@ npm install
 make
 make install
 ```
+
+### Finish
+Uguu should now be up and running! 
