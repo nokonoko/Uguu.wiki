@@ -37,7 +37,6 @@ mkdir /var/www/files
 ```
 
 * Uguu: `/var/www/uguu`
-* Uguu compiled: `/var/www/uguu/dist`
 * Uploaded files: `/var/www/files`
 * Database: `/var/www/db`
 
