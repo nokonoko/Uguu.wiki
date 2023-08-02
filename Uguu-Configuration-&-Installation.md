@@ -18,7 +18,7 @@ This page contains documentation about Uguu V1.7.3. If you want instructions on 
 Start off by installing the following packages:
 ```
 apt-get install build-essential nginx-full php8.1-fpm php8.1 sqlite3 php8.1-sqlite3 \
-php8.1-curl nodejs git php8.1-cli php8.1-lz4 \
+php8.1-curl nodejs npm git php8.1-cli php8.1-lz4 \
 php8.1-mcrypt php8.1-mysql php8.1-xdebug php8.1-zip \
 php8.1-common php8.1-readline php8.1-bcmath php8.1-common php8.1-xml
 ```
