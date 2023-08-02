@@ -32,7 +32,6 @@ Assuming you are using the following paths for various things, if they don't exi
 ```
 mkdir /var/www
 mkdir /var/www/uguu
-mkdir /var/www/uguu/dist
 mkdir /var/www/db
 mkdir /var/www/files
 ```
