@@ -50,7 +50,7 @@ git clone https://github.com/nokonoko/Uguu .
 
 Now let's setup the database, run this command:
 ```
-sqlite3 uguu.sq3 -init /var/www/uguu/src/static/dbSchemas/sqlite_schema.sql ""
+sqlite3 /var/www/db/uguu.sq3 -init /var/www/uguu/src/static/dbSchemas/sqlite_schema.sql ""
 ```
 
 Then set the correct permissions so Nginx, PHP and SQLite can do their thing.   
