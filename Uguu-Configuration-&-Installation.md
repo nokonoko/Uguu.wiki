@@ -2,7 +2,7 @@
 
 For submitting issues visit [Uguu on Github](https://github.com/nokonoko/Uguu).
 
-This page contains documentation about Uguu V1.7.4. If you want instructions on how to install the Docker version of Uguu click [here](https://github.com/nokonoko/Uguu/wiki/Deploying-Uguu-V1.7.2-on-Docker) instead.
+This page contains documentation about Uguu V1.7.4. If you want instructions on how to install the Docker version of Uguu click [here](https://github.com/nokonoko/Uguu/wiki/Deploying-Uguu-V1.7.4-on-Docker) instead.
 
 ## Requirements
 ### Software
