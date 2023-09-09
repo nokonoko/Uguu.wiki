@@ -2,16 +2,14 @@
 
 For submitting issues visit [Uguu on Github](https://github.com/nokonoko/Uguu).
 
-This page contains documentation about Uguu V1.7.5. If you want instructions on how to install the Docker version of Uguu click [here](https://github.com/nokonoko/Uguu/wiki/Deploying-Uguu-V1.7.5-on-Docker) instead.
-
 ## Requirements
 ### Software
 * Debian 11 or newer
 * Nginx
-* PHP/PHP-FPM-8.1 or newer (if PHP8.1 is missing you can install it by following this [this guide](https://computingforgeeks.com/how-to-install-php-on-debian-linux-2/)).
+* PHP/PHP-FPM-8.1 (if PHP8.1 is missing you can install it by following this [this guide](https://computingforgeeks.com/how-to-install-php-on-debian-linux-2/)).
 * Git
 * SQLite3 (also supports MySQL & PostgreSQL)
-* Node.js 11 or higher and NPM
+* Node.js 11 (can easily be installed from [this repo](https://github.com/nodesource/distributions)) or higher and NPM
 
 ## Installation
 ### Packages
@@ -61,28 +59,6 @@ chown www-data:www-data /var/www/files
 chmod -R 775 /var/www
 ```
 
-### Setup deletion scripts
-
-These scripts checks the age of the files and in the database and deletes them if they are older then 24 hours. They however only work if you're using SQLite as the database, you may make
-your own scripts for MySQL/Postgres or look into using MySQL's event scheduler or a plugin for Postgres called pg_cron.
-
-If you want to host files for longer you will need to edit `hours=$((XXX*60))` replace XXX with hours in expire time, and `datetime('now', '-XXX hours')` replace XXX with hours in expire time.
-
-### If you want files to expire you will need to do the following:
-
-1. Make the scripts executable:
-```
-chmod a+x /var/www/uguu/src/static/scripts/checkdb.sh
-chmod a+x /var/www/uguu/src/static/scripts/checkfiles.sh
-```
-2. Edit `/var/www/uguu/checkdb.sh` and replace `/path/to/db/uguu.sq3` with `/var/www/db/uguu.sq3`
-3. Edit `/var/www/uguu/checkfiles.sh` and replace `/path/to/files/` with `/var/www/uguu/files/`
-4. Add the scripts to run via crontab (`crontab -e`) as root or www-data. Enter the following into crontab:
-```
-0,30 * * * * bash /var/www/uguu/src/static/scripts/checkfiles.sh
-0,30 * * * * bash /var/www/uguu/src/static/scripts/checkdb.sh
-```
-
 ### Nginx example configuration
 
 We won't cover settings everything up, here are some Nginx examples.
@@ -91,7 +67,7 @@ We won't cover settings everything up, here are some Nginx examples.
 ```
 server {
     listen            443 ssl http2;
-    server_name       www.yourdomain.com yourdomain.com;
+    server_name       dev.uguu.se;
 
     ssl on;
     ssl_certificate   /path/to/fullchain.pem;
@@ -100,7 +76,7 @@ server {
     ssl_ciphers       'EECDH+AESGCM:EDH+AESGCM:AES256+EECDH:AES256+EDH';
     ssl_ecdh_curve    secp384r1;  
 
-    root              /path/to/uguu/dist/public/;
+    root              /var/www/uguu/dist/public/;
     autoindex         off;
     access_log        off;
     index index.html  index.php;  
@@ -126,8 +102,8 @@ server {
 }
 server {
     listen           80;
-    server_name      www.domain.com domain.com;
-    return 301       https://domain.com$request_uri;
+    server_name      dev.uguu.se;
+    return 301       https://dev.uguu.se$request_uri;
   }
 ```
 
@@ -135,7 +111,7 @@ server {
 ```
 server {
     listen           443 ssl;
-    server_name      www.subdomain.serveryourfiles.com subdomain.serveryourfiles.com;
+    server_name      files.dev.uguu.se;
 
     ssl              on;
     ssl_certificate  /path/to/fullchain.pem;
@@ -151,8 +127,8 @@ server {
   }
 server {
     listen           80;
-    server_name      www.subdomain.serveryourfiles.com subdomain.serveryourfiles.com;
-    return 301       https://subdomain.serveryourfiles.com$request_uri;
+    server_name      files.dev.uguu.se;
+    return 301       https://files.dev.uguu.se$request_uri;
   }  
 ```
 
@@ -160,7 +136,7 @@ server {
 ```
 server {
     listen           443 ssl;
-    server_name      www.yourdomain.com yourdomain.com;
+    server_name      dev.uguu.se;
     ssl              on;
     ssl_certificate  /path/to/fullchain.pem;
     ssl_certificate_key /path/to/privkey.pem;
@@ -204,8 +180,8 @@ server {
   }
 server {
     listen           80;
-    server_name      www.domain.com domain.com;
-    return 301       https://domain.com$request_uri;
+    server_name      dev.uguu.se;
+    return 301       https://dev.uguu.se$request_uri;
   }  
 ```
 
@@ -240,18 +216,18 @@ It should be located at `/var/www/uguu/src/config.json`
 * `pages` what pages to compile from the templates.
 * `DEBUG` shows errors beyond the "servers error" message, should only be enabled for debugging and not in production.
 * `max_upload_size` default is 128, the max file size which an user can upload in MB. Be sure this matches the PHP/Nginx configuration.
-* `expireTime` e.g 24 (as in 24 hours), set this to match your expire time.
-* `siteName` the name of your site, e.g SuperKawaiiHost. This will appear in the browser title and on several places on the website. If you changed the expire time remember to change that here
-as well.
-* `subTitle` site subtitle.
-* `DOMAIN` the URL to your site e.g SuperKawaiiHost.com
-* `FILE_DOMAIN` the URL of the subdomain serving the uploaded files, e.g a.superkawaiihost.com.
+* `expireTime` e.g 24, if the below value is set to hours this will mean 24 hours before files expire.
+* `expireTimeUnit` can be set to seconds, minutes, hours, days, weeks, months or years.
+* `siteName` the name of your site, e.g Uguu. This will appear in the browser title and on several places on the website.
+* `subTitle` site subtitle, e.g temporary file hosting
+* `DOMAIN` the URL to your site e.g dev.uguu.se
+* `FILE_DOMAIN` the URL of the subdomain serving the uploaded files, e.g files.dev.uguu.se.
 * `abuseContact` the email dedicated to receive abuse reports, this can be the same as infoContact if you want. Make sure it's a valid email or else you run the risk of getting into trouble from
 your server provider.
 * `infoContact` the email dedicated to receive general email from users.
 * `ServerCountryLocation` the country your server is located in, this is related to abuse/DMCA since it often depends on local laws.
 * `SiteMetaInfo` a description of your site, search engines show this data in searches for your site.
-* `ToolsDesc` some text added to the tools page to inform users about the need to modify the existing tools. You can change this to whatever you want.
+* `showGithub` true/false, if the Github link to this repo should show up in the nav bar.
 * `donationBanner` true/false depending if you want to compile the donation banner.
 * `paypalUrl` the URL to your Paypal donation page. This can be ignored if the donations banner isn't enabled, or if you don't want to enable that method of donating.
 * `bitcoinAddress` your BTC address for donations. This can be ignored if the donations banner isn't enabled. or if you don't want to enable that method of donating.
@@ -289,6 +265,15 @@ cd /var/www/uguu/
 npm install
 make
 make install
+```
+
+### Setup file expiration
+
+In order for Uguu to delete files after they expire you will need to add a crontab entry on the root user, simply run `crontab -e` as root and add the following entry:
+
+```
+#Run file expiration check every 1 minute
+* * * * * /usr/bin/php8.1 /var/www/uguu/dist/checkExpire.php
 ```
 
 ### Finish
