@@ -227,6 +227,7 @@ your server provider.
 * `infoContact` the email dedicated to receive general email from users.
 * `ServerCountryLocation` the country your server is located in, this is related to abuse/DMCA since it often depends on local laws.
 * `SiteMetaInfo` a description of your site, search engines show this data in searches for your site.
+* `responseTime` e.g "24 hours", will be shown in the FAQ for your take down response time.
 * `showGithub` true/false, if the Github link to this repo should show up in the nav bar.
 * `donationBanner` true/false depending if you want to compile the donation banner.
 * `paypalUrl` the URL to your Paypal donation page. This can be ignored if the donations banner isn't enabled, or if you don't want to enable that method of donating.
