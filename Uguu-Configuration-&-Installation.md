@@ -84,6 +84,8 @@ server {
     resolver 1.1.1.1 8.8.8.8 valid=300s;
     resolver_timeout 5s;
 
+    add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
+
     root              /var/www/uguu/dist/public/;
     autoindex         off;
     access_log        off;
@@ -136,6 +138,8 @@ server {
     resolver 1.1.1.1 8.8.8.8 valid=300s;
     resolver_timeout 5s;
 
+    add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
+
     root             /var/www/files/;
     autoindex        off;
     access_log       off;
@@ -167,6 +171,8 @@ server {
     ssl_stapling_verify on;
     resolver 1.1.1.1 8.8.8.8 valid=300s;
     resolver_timeout 5s;
+
+    add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
 
     root             /var/www/uguu/dist/public/;
     autoindex        off;
