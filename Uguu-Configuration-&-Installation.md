@@ -73,8 +73,16 @@ server {
     ssl_certificate   /path/to/fullchain.pem;
     ssl_certificate_key /path/to/privkey.pem;
     ssl_protocols     TLSv1.2 TLSv1.3;
-    ssl_ciphers       'EECDH+AESGCM:EDH+AESGCM:AES256+EECDH:AES256+EDH';
-    ssl_ecdh_curve    secp384r1;  
+    ssl_ciphers 'ECDHE-RSA-CHACHA20-POLY1305:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-RSA-AES256-GCM-SHA384:DHE-RSA-AES256-CCM:DHE-RSA-AES256-CCM8:DHE-RSA-AES256-GCM-SHA384:DHE-RSA-AES128-CCM:DHE-RSA-AES128-CCM8:DHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES128-GCM-SHA256';
+    ssl_prefer_server_ciphers on;
+    ssl_session_tickets off;
+    ssl_session_timeout 1d;
+    ssl_session_cache shared:SSL:10m;
+    ssl_buffer_size 8k;
+    ssl_stapling on;
+    ssl_stapling_verify on;
+    resolver 1.1.1.1 8.8.8.8 valid=300s;
+    resolver_timeout 5s;
 
     root              /var/www/uguu/dist/public/;
     autoindex         off;
@@ -117,8 +125,16 @@ server {
     ssl_certificate  /path/to/fullchain.pem;
     ssl_certificate_key /path/to/privkey.pem;
     ssl_protocols    TLSv1.2 TLSv1.3;
-    ssl_ciphers      'EECDH+AESGCM:EDH+AESGCM:AES256+EECDH:AES256+EDH';
-    ssl_ecdh_curve   secp384r1;
+    ssl_ciphers 'ECDHE-RSA-CHACHA20-POLY1305:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-RSA-AES256-GCM-SHA384:DHE-RSA-AES256-CCM:DHE-RSA-AES256-CCM8:DHE-RSA-AES256-GCM-SHA384:DHE-RSA-AES128-CCM:DHE-RSA-AES128-CCM8:DHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES128-GCM-SHA256';
+    ssl_prefer_server_ciphers on;
+    ssl_session_tickets off;
+    ssl_session_timeout 1d;
+    ssl_session_cache shared:SSL:10m;
+    ssl_buffer_size 8k;
+    ssl_stapling on;
+    ssl_stapling_verify on;
+    resolver 1.1.1.1 8.8.8.8 valid=300s;
+    resolver_timeout 5s;
 
     root             /var/www/files/;
     autoindex        off;
@@ -141,8 +157,16 @@ server {
     ssl_certificate  /path/to/fullchain.pem;
     ssl_certificate_key /path/to/privkey.pem;
     ssl_protocols    TLSv1.2 TLSv1.3;
-    ssl_ciphers      'EECDH+AESGCM:EDH+AESGCM:AES256+EECDH:AES256+EDH';
-    ssl_ecdh_curve   secp384r1;
+    ssl_ciphers 'ECDHE-RSA-CHACHA20-POLY1305:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-RSA-AES256-GCM-SHA384:DHE-RSA-AES256-CCM:DHE-RSA-AES256-CCM8:DHE-RSA-AES256-GCM-SHA384:DHE-RSA-AES128-CCM:DHE-RSA-AES128-CCM8:DHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES128-GCM-SHA256';
+    ssl_prefer_server_ciphers on;
+    ssl_session_tickets off;
+    ssl_session_timeout 1d;
+    ssl_session_cache shared:SSL:10m;
+    ssl_buffer_size 8k;
+    ssl_stapling on;
+    ssl_stapling_verify on;
+    resolver 1.1.1.1 8.8.8.8 valid=300s;
+    resolver_timeout 5s;
 
     root             /var/www/uguu/dist/public/;
     autoindex        off;
