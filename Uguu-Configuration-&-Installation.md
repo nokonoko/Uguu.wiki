@@ -80,7 +80,7 @@ server {
     ssl_session_tickets off;
     ssl_session_timeout 1d;
     ssl_session_cache shared:SSL:10m;
-    ssl_buffer_size 8k;
+    ssl_buffer_size 4k;
 
     ssl_stapling on;
     ssl_stapling_verify on;
@@ -137,7 +137,7 @@ server {
     ssl_session_tickets off;
     ssl_session_timeout 1d;
     ssl_session_cache shared:SSL:10m;
-    ssl_buffer_size 8k;
+    ssl_buffer_size 16k;
 
     ssl_stapling on;
     ssl_stapling_verify on;
@@ -174,7 +174,7 @@ server {
     ssl_session_tickets off;
     ssl_session_timeout 1d;
     ssl_session_cache shared:SSL:10m;
-    ssl_buffer_size 8k;
+    ssl_buffer_size 16k;
 
     ssl_stapling on;
     ssl_stapling_verify on;
