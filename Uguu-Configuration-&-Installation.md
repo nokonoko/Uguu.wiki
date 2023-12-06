@@ -75,6 +75,7 @@ server {
 
     ssl_protocols     TLSv1.2 TLSv1.3;
     ssl_ciphers 'ECDHE-RSA-CHACHA20-POLY1305:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-RSA-AES256-GCM-SHA384:DHE-RSA-AES256-CCM:DHE-RSA-AES256-CCM8:DHE-RSA-AES256-GCM-SHA384:DHE-RSA-AES128-CCM:DHE-RSA-AES128-CCM8:DHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES128-GCM-SHA256';
+    ssl_ecdh_curve    secp384r1;
     ssl_prefer_server_ciphers on;
     ssl_session_tickets off;
     ssl_session_timeout 1d;
@@ -131,6 +132,7 @@ server {
 
     ssl_protocols    TLSv1.2 TLSv1.3;
     ssl_ciphers 'ECDHE-RSA-CHACHA20-POLY1305:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-RSA-AES256-GCM-SHA384:DHE-RSA-AES256-CCM:DHE-RSA-AES256-CCM8:DHE-RSA-AES256-GCM-SHA384:DHE-RSA-AES128-CCM:DHE-RSA-AES128-CCM8:DHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES128-GCM-SHA256';
+    ssl_ecdh_curve    secp384r1;
     ssl_prefer_server_ciphers on;
     ssl_session_tickets off;
     ssl_session_timeout 1d;
@@ -167,6 +169,7 @@ server {
 
     ssl_protocols    TLSv1.2 TLSv1.3;
     ssl_ciphers 'ECDHE-RSA-CHACHA20-POLY1305:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-RSA-AES256-GCM-SHA384:DHE-RSA-AES256-CCM:DHE-RSA-AES256-CCM8:DHE-RSA-AES256-GCM-SHA384:DHE-RSA-AES128-CCM:DHE-RSA-AES128-CCM8:DHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES128-GCM-SHA256';
+    ssl_ecdh_curve    secp384r1;
     ssl_prefer_server_ciphers on;
     ssl_session_tickets off;
     ssl_session_timeout 1d;
