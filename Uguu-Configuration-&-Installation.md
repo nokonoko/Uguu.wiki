@@ -270,8 +270,8 @@ your server provider.
 * `showGithub` true/false, if the Github link to this repo should show up in the nav bar.
 * `donationBanner` true/false depending if you want to compile the donation banner.
 * `paypalUrl` the URL to your Paypal donation page. This can be ignored if the donations banner isn't enabled, or if you don't want to enable that method of donating.
-* `bitcoinAddress` your BTC address for donations. This can be ignored if the donations banner isn't enabled. or if you don't want to enable that method of donating.
-* `flattrUrl` your Flattr donation URL. This can be ignored if the donations banner isn't enabled. or if you don't want to enable that method of donating.
+* `bitcoinAddress` your Bitcoin address for donations. This can be ignored if the donations banner isn't enabled. or if you don't want to enable that method of donating.
+* `ethereumAddress` your Ethereum address for donations. This can be ignored if the donations banner isn't enabled. or if you don't want to enable that method of donating.
 * `kofiUrl` your Ko-Fi donation URL. This can be ignored if the donations banner isn't enabled. or if you don't want to enable that method of donating.
 * `malwareBanner` true/false depending if you want to compile the malware banner.
 * `DB_MODE` set this to sqlite, mysql or pgsql depending on the database you're gonna use.
