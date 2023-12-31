@@ -281,7 +281,7 @@ your server provider.
 * `LOG_IP` default is false seeing as Uguu is made to be privacy aware, if you want you can turn this on and the IP of the uploaded file will be stored in the database.
 * `ANTI_DUPE` default is false, if enabled a file already uploaded won't be uploaded again and instead the existing file url will be returned.
 * `BLACKLIST_DB` true/false depending if you want to activate file blacklist filtering.
-* `FILTER_MODE` default is true and recommended so extension and MIME blocking is active.
+* `FILTER_MODE` if set to true the file MIME/extension filter will be in blacklist mode, if set to true it will be in whitelist mode.
 * `RATE_LIMIT` true/false for upload rate limit.
 * `RATE_LIMIT_TIMEOUT` in seconds for rate limit timeout, e.g 60.
 * `RATE_LIMIT_FILES` max files allowed to be uploaded within that rate limit timeout, e.g 100.
@@ -290,9 +290,9 @@ your server provider.
 * `NAME_LENGTH` the length of the new filename, default is 8, this can be increased or decreased however setting too low makes it easier to brute force a list of uploaded files or increases the
 chances of the filename already existing in the database.
 * `ID_CHARSET` the characters that will be used to randomly generate a new filename, just leave this as it is.
-* `BLOCKED_EXTENSIONS` is a list of the blocked file extensions, these can not be uploaded. It's recommended to keep the defaults since they are commonly used by malicious actors to spread
+* `FILTER_EXTENSIONS` is a list of the file extensions that will be included in the whitelist or blacklist filter, these can not be uploaded. It's recommended to keep the defaults since they are commonly used by malicious actors to spread
 malware via file sharing services. You may remove or add extensions to this list.
-* `BLOCKED_MIME` this is a list of blocked MIME types, a MIME identifies what kind of format a file is since you can save an executable file as a .jpg, it's recommended that blocked extensions
+* `FILTER_MIME` this is a list of MIME types that will be included in the whitelist or blacklist filter, a MIME identifies what kind of format a file is since you can save an executable file as a .jpg, it's recommended that blocked extensions
 match MIME types. You may remove or add MIME types to this list.
 
 ### Compilation
