@@ -308,6 +308,7 @@ make install
 ```
 
 ### Setup file expiration
+**If you don't want files to expire and get deleted you can go ahead and skip this step.**
 
 In order for Uguu to delete files after they expire you will need to add a crontab entry on the root user, simply run `crontab -e` as root and add the following entry:
 
