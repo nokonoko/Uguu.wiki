@@ -6,10 +6,10 @@ For submitting issues visit [Uguu on Github](https://github.com/nokonoko/Uguu).
 ### Software
 * Debian 11 or newer
 * Nginx
-* PHP/PHP-FPM-8.1 (if PHP8.1 is missing you can install it by following this [this guide](https://computingforgeeks.com/how-to-install-php-on-debian-linux-2/)).
+* PHP/PHP-FPM-8.1 (if PHP8.1 is missing you can add the Sury PHP repo by following this [this guide](https://github.com/oerdnj/deb.sury.org/wiki/Frequently-Asked-Questions)).
 * Git
 * SQLite3 (also supports MySQL & PostgreSQL)
-* Node.js 11 (can easily be installed from [this repo](https://github.com/nodesource/distributions)) or higher and NPM
+* NodeJS 11 (can easily be installed from [this repo](https://github.com/nodesource/distributions)) or higher and NPM
 
 ## Installation
 ### Packages
