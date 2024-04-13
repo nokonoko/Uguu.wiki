@@ -6,7 +6,7 @@ For submitting issues visit [Uguu on Github](https://github.com/nokonoko/Uguu).
 ### Software
 * Debian 11 or newer
 * Nginx
-* PHP/PHP-FPM-8.1 (if PHP8.1 is missing you can add the Sury PHP repo by following this [this guide](https://github.com/oerdnj/deb.sury.org/wiki/Frequently-Asked-Questions))
+* PHP/PHP-FPM-8.3 (if PHP8.3 is missing you can add the Sury PHP repo by following this [this guide](https://github.com/oerdnj/deb.sury.org/wiki/Frequently-Asked-Questions))
 * Git
 * SQLite3 (also supports MySQL & PostgreSQL)
 * NodeJS 18 (can easily be installed from [this repo](https://github.com/nodesource/distributions)) or higher and NPM.
@@ -15,10 +15,10 @@ For submitting issues visit [Uguu on Github](https://github.com/nokonoko/Uguu).
 ### Packages
 Start off by installing the following packages:
 ```
-apt-get install build-essential nginx-full php8.1-fpm php8.1 sqlite3 php8.1-sqlite3 \
-php8.1-curl nodejs npm git php8.1-cli php8.1-lz4 \
-php8.1-mcrypt php8.1-mysql php8.1-pgsql php8.1-xdebug php8.1-zip \
-php8.1-common php8.1-readline php8.1-bcmath php8.1-common php8.1-xml
+apt-get install build-essential nginx-full php8.3-fpm php8.3 sqlite3 php8.3-sqlite3 \
+php8.3-curl nodejs npm git php8.3-cli \
+php8.3-mcrypt php8.3-mysql php8.3-pgsql php8.3-xdebug php8.3-zip \
+php8.3-common php8.3-readline php8.3-bcmath php8.3-common php8.3-xml
 ```
 
 ### Domain and SSL certificate
@@ -105,7 +105,7 @@ server {
     gzip_types        text/css text/js text/javascript application/javascript application/x-javascript;
 
     location ~* \.php$ {
-    fastcgi_pass     unix:/var/run/php/php8.1-fpm.sock;
+    fastcgi_pass     unix:/var/run/php/php8.3-fpm.sock;
     fastcgi_intercept_errors on;
     fastcgi_index    index.php;
     fastcgi_split_path_info ^(.+\.php)(.*)$;
@@ -209,7 +209,7 @@ server {
     gzip_types       text/css text/js text/javascript application/javascript application/x-javascript;
 
     location ~* \.php$ {
-    fastcgi_pass     unix:/var/run/php/php8.1-fpm.sock;
+    fastcgi_pass     unix:/var/run/php/php8.3-fpm.sock;
     fastcgi_intercept_errors on;
     fastcgi_index    index.php;
     fastcgi_split_path_info ^(.+\.php)(.*)$;
@@ -228,7 +228,7 @@ server {
 You will need to increase `client_max_body_size` in `nginx.conf` to the max file upload size (e.g 128M which is the same as 128MB).
 
 ### PHP-FPM Configuration
-Edit `/etc/php/8.1/fpm/php.ini` and change the settings `post_max_size`, note that this value must be higher then `upload_max_filesize`. So for example 256M and 128M.
+Edit `/etc/php/8.3/fpm/php.ini` and change the settings `post_max_size`, note that this value must be higher then `upload_max_filesize`. So for example 256M and 128M.
 
 No further configuration should be needed for PHP unless you want to enable e.g OPCache. I will not cover that at this time.
 
@@ -237,7 +237,7 @@ No further configuration should be needed for PHP unless you want to enable e.g 
 Now we just need to restart some services in order to load the new configuration.
 ```
 service nginx restart
-service php8.1-fpm restart
+service php8.3-fpm restart
 ```
 
 ## Uguu Configuration and installation
@@ -314,7 +314,7 @@ In order for Uguu to delete files after they expire you will need to add a cront
 
 ```
 #Run file expiration check every 1 minute
-* * * * * /usr/bin/php8.1 /var/www/uguu/dist/checkExpire.php
+* * * * * /usr/bin/php8.3 /var/www/uguu/dist/checkExpire.php
 ```
 
 ### Finish
