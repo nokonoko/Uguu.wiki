@@ -1,4 +1,4 @@
-## About
+### About
 This guide will _hopefully_ allow you to optimize the underlying stack in order to improve Uguu's performance and ability to scale. This page in a work in progress and not finished.
 
 For the meantime this only covers the following setup:
