@@ -254,6 +254,7 @@ It should be located at `/var/www/uguu/src/config.json`
 
 * `pages` what pages to compile from the templates.
 * `DEBUG` shows errors beyond the "servers error" message, should only be enabled for debugging and not in production.
+* `BENCHMARK_MODE` should be set to `false` when not benchmarking, otherwise file(s) will not be uploaded.
 * `max_upload_size` default is 128, the max file size which an user can upload in MB. Be sure this matches the PHP/Nginx configuration.
 * `expireTime` e.g 24, if the below value is set to hours this will mean 24 hours before files expire.
 * `expireTimeUnit` can be set to seconds, minutes, hours, days, weeks, months or years.
