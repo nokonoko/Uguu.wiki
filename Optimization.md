@@ -67,6 +67,11 @@ opcache.fast_shutdown=1
 
 &nbsp;
 
+### PHP-FPM Tuning
+Work in progress.
+
+&nbsp;
+
 ## Database
 ### Create INDEX in DB
 Make sure the indexes are created, this greatly improves performance when performing filename generation, antidupe, blacklist or rate-limit checks against the database, especially on big databases.
@@ -80,6 +85,8 @@ CREATE INDEX blacklist_hash_idx ON blacklist (hash);
 
 ### PostgreSQL Tuning
 Work in progress.
+
+&nbsp;
 
 ## Nginx
 Work in progress.
