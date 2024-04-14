@@ -56,7 +56,7 @@ Edit `config.json` and set the following values:
 &nbsp;
 
 ### Running Benchmark
-Before running a benchmark, make sure you have set a [Configuration Mode](https://github.com/nokonoko/Uguu/wiki/Benchmark#configuration-mode) first.
+Before running a benchmark, make sure you have set a [Configuration Mode](https://github.com/nokonoko/Uguu/wiki/Benchmarking#configuration-mode) first.
 
 &nbsp;
 
