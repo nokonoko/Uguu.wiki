@@ -80,3 +80,6 @@ CREATE INDEX blacklist_hash_idx ON blacklist (hash);
 
 ### PostgreSQL
 Work in progress.
+
+## Nginx
+Work in progress.
