@@ -230,7 +230,7 @@ You will need to increase `client_max_body_size` in `nginx.conf` to the max file
 ### PHP-FPM Configuration
 Edit `/etc/php/8.3/fpm/php.ini` and change the settings `post_max_size`, note that this value must be higher then `upload_max_filesize`. So for example 256M and 128M.
 
-No further configuration should be needed for PHP unless you want to enable e.g OPCache. I will not cover that at this time.
+No further configuration should be needed for PHP.
 
 ### Restarting services
 
@@ -318,4 +318,7 @@ In order for Uguu to delete files after they expire you will need to add a cront
 ```
 
 ### Finish
-Uguu should now be up and running! 
+Uguu should now be up and running!
+
+## Optimization
+In order for Uguu to perform better and have the ability to scale you should follow this [Optimization Guide](https://github.com/nokonoko/Uguu/wiki/Optimization).
