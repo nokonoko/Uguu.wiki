@@ -78,7 +78,7 @@ CREATE INDEX ratelimit_iphash_idx ON ratelimit (iphash);
 CREATE INDEX blacklist_hash_idx ON blacklist (hash);
 ```
 
-### PostgreSQL
+### PostgreSQL Tuning
 Work in progress.
 
 ## Nginx
