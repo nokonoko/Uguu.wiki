@@ -1,4 +1,4 @@
-### About
+## About
 This guide will _hopefully_ allow you to optimize the underlying stack in order to improve Uguu's performance and ability to scale. This page in a work in progress and not finished.
 
 For the meantime this only covers the following setup:
@@ -9,11 +9,12 @@ For the meantime this only covers the following setup:
 
 &nbsp;
 
-### Hardware
+## Hardware
 Running your OS and database on SSD/NVME drives and storing all uploaded files on separate drives will allow for more efficient caching and lookup times.
 
 &nbsp;
 
+## Debian
 ### Swappiness
 In order to force Debian to cache as much as possible in RAM rather then swap, add the following to to end of `sysctl.conf`.
 
@@ -28,6 +29,7 @@ Then run the following command to apply it live, otherwise it will be applied af
 
 &nbsp;
 
+## PHP
 ### Disable XDebug
 If the package `php8.3-xdebug` is installed, make sure it's disabled.
 
@@ -65,6 +67,7 @@ opcache.fast_shutdown=1
 
 &nbsp;
 
+## Database
 ### Create INDEX in DB
 Make sure the indexes are created, this greatly improves performance when performing filename generation, antidupe, blacklist or rate-limit checks against the database, especially on big databases.
 
