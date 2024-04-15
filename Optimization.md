@@ -86,6 +86,8 @@ CREATE INDEX blacklist_hash_idx ON blacklist (hash);
 ### PostgreSQL Tuning
 Use [PGTune](https://pgtune.leopard.in.ua/) to generate a tuned configuration.
 
+[PgHero](https://github.com/ankane/pghero) is a great tool to get a quick overview of your PG's performance.
+
 &nbsp;
 
 ## Nginx
