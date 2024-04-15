@@ -29,7 +29,7 @@ Edit `config.json` and set the following values:
 * `"BLACKLIST_DB": false`
 * `"RATE_LIMIT": false`
 
-More modes will be added in the future.
+More modes will be added in the future in order to benchmark with the anti-dupe/blacklist/rate-limit features enabled.
 
 &nbsp;
 
