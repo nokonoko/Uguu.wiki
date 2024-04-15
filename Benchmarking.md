@@ -29,29 +29,7 @@ Edit `config.json` and set the following values:
 * `"BLACKLIST_DB": false`
 * `"RATE_LIMIT": false`
 
-#### Normal + Blacklist Check Benchmark
-Edit `config.json` and set the following values:
-* `"DEBUG": false`
-* `"BENCHMARK_MODE": true`
-* `"ANTI_DUPE": false`
-* `"BLACKLIST_DB": true`
-* `"RATE_LIMIT": false`
-
-#### Antidupe + Blacklist Check Benchmark
-Edit `config.json` and set the following values:
-* `"DEBUG": false`
-* `"BENCHMARK_MODE": true`
-* `"ANTI_DUPE": true`
-* `"BLACKLIST_DB": true`
-* `"RATE_LIMIT": false`
-
-#### Rate-limit Check Benchmark
-Edit `config.json` and set the following values:
-* `"DEBUG": false`
-* `"BENCHMARK_MODE": true`
-* `"ANTI_DUPE": false`
-* `"BLACKLIST_DB": false`
-* `"RATE_LIMIT": true`
+More modes will be added in the future.
 
 &nbsp;
 
