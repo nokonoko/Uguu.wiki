@@ -84,7 +84,7 @@ CREATE INDEX blacklist_hash_idx ON blacklist (hash);
 ```
 
 ### PostgreSQL Tuning
-Work in progress.
+Use [PGTune](https://pgtune.leopard.in.ua/) to generate a tuned configuration.
 
 &nbsp;
 
