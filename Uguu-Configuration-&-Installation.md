@@ -261,7 +261,7 @@ It should be located at `/var/www/uguu/src/config.json`
 * `siteName` the name of your site, e.g Uguu. This will appear in the browser title and on several places on the website.
 * `subTitle` site subtitle, e.g temporary file hosting
 * `DOMAIN` the URL to your site e.g dev.uguu.se
-* `FILE_DOMAIN` the URL of the subdomain serving the uploaded files, e.g `files.dev.uguu.se`. If you are using Uguu without a subdomain to serve files this should also include the path to the files under the same domain without an extra forward slash, e.g `dev.uguu.se/files`.
+* `FILE_DOMAIN` the URL of the subdomain serving the uploaded files, e.g files.dev.uguu.se. If you are using Uguu without a subdomain to serve files this should also include the path to the files under the same domain without an extra forward slash, e.g dev.uguu.se/files.
 * `abuseContact` the email dedicated to receive abuse reports, this can be the same as infoContact if you want. Make sure it's a valid email or else you run the risk of getting into trouble from
 your server provider.
 * `infoContact` the email dedicated to receive general email from users.
