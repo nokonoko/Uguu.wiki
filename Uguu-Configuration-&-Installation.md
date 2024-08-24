@@ -91,17 +91,17 @@ server {
     root              /var/www/uguu/dist/public/;
     autoindex         off;
     access_log        off;
-    index index.html  index.php;  
+    index index.html  index.php;
+    etag              on;
 
-    location ~* \.(css|js|jpg|jpeg|gif|png|ico|xml|eot|woff|woff2|ttf|svg|otf|x-icon|avif|webp|apng)$ {
+    location ~* \.(css|js|jpg|jpeg|gif|png|ico|xml|eot|woff|woff2|ttf|svg|otf|x-icon|avif|webp|apng|gz|avif)$ {
       expires         30d;
     }
 
-    gzip              on;
-    gzip_min_length   1000;
-    gzip_comp_level   6;
-    gzip_proxied      any;
-    gzip_types        text/css text/js text/javascript application/javascript application/x-javascript;
+    gzip_static  always;
+    gzip_proxied expired no-cache no-store private auth;
+    gunzip       on;
+    gzip         off;
 
     location ~* \.php$ {
     fastcgi_pass     unix:/var/run/php/php8.3-fpm.sock;
@@ -148,6 +148,7 @@ server {
     autoindex        off;
     access_log       off;
     index            index.html;
+    etag             on;
   }
 server {
     listen           80;
@@ -185,7 +186,7 @@ server {
     access_log       off;
     index index.html index.php;
 
-    location ~* \.(css|js|jpg|jpeg|gif|png|ico|xml|eot|woff|woff2|ttf|svg|otf|x-icon|avif|webp|apng)$ {
+    location ~* \.(css|js|jpg|jpeg|gif|png|ico|xml|eot|woff|woff2|ttf|svg|otf|x-icon|avif|webp|apng|gz|avif)$ {
     expires          30d;
     }
 
@@ -199,11 +200,10 @@ server {
     }
   }
 
-    gzip             on;
-    gzip_min_length  1000;
-    gzip_comp_level  6;
-    gzip_proxied     any;
-    gzip_types       text/css text/js text/javascript application/javascript application/x-javascript;
+    gzip_static  always;
+    gzip_proxied expired no-cache no-store private auth;
+    gunzip       on;
+    gzip         off;
 
     location ~* \.php$ {
     fastcgi_pass     unix:/var/run/php/php8.3-fpm.sock;
