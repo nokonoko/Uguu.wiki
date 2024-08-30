@@ -103,7 +103,23 @@ server {
     gunzip       on;
     gzip         off;
 
+    rewrite ^(/.*)\.html(\?.*)?$ $1$2 permanent;
+    rewrite ^/(.*)/$ /$1 permanent;
+
+    location /robots.txt {
+     try_files $uri $uri/;
+    }
+
+    location / {
+      try_files $uri/index.html $uri.html $uri/ @extensionless-php;
+    }
+
+    location @extensionless-php {
+      rewrite ^(.*)$ $1.php last;
+    }
+
     location ~* \.php$ {
+    try_files $uri =404;
     fastcgi_pass     unix:/var/run/php/php8.3-fpm.sock;
     fastcgi_intercept_errors on;
     fastcgi_index    index.php;
@@ -205,7 +221,23 @@ server {
     gunzip       on;
     gzip         off;
 
+    rewrite ^(/.*)\.html(\?.*)?$ $1$2 permanent;
+    rewrite ^/(.*)/$ /$1 permanent;
+
+    location /robots.txt {
+     try_files $uri $uri/;
+    }
+
+    location / {
+      try_files $uri/index.html $uri.html $uri/ @extensionless-php;
+    }
+
+    location @extensionless-php {
+      rewrite ^(.*)$ $1.php last;
+    }
+
     location ~* \.php$ {
+    try_files $uri =404;
     fastcgi_pass     unix:/var/run/php/php8.3-fpm.sock;
     fastcgi_intercept_errors on;
     fastcgi_index    index.php;
