@@ -258,8 +258,8 @@ You will need to increase `client_max_body_size` in `nginx.conf` to the max file
 
 ### PHP-FPM Configuration
 Edit `/etc/php/8.3/fpm/php.ini` and change the settings `post_max_size` and `upload_max_filesize`.
-`upload_max_filesize` defines the max size a file is allowed to be, so in this case set this to 128M.
-`post_max_size` defines how much data we can send in a single POST, setting this to 256M should be fine (128M * 2).
+* `upload_max_filesize` defines the max size a file is allowed to be, so in this case set this to 128M.
+* `post_max_size` defines how much data we can send in a single POST, setting this to 256M should be fine (128M * 2).
 
 No further configuration should be needed for PHP.
 
