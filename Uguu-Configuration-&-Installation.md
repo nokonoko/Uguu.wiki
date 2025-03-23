@@ -9,7 +9,6 @@ For submitting issues visit [Uguu on Github](https://github.com/nokonoko/Uguu).
 * PHP/PHP-FPM-8.3 (if PHP8.3 is missing you can add the Sury PHP repo by following this [this guide](https://github.com/oerdnj/deb.sury.org/wiki/Frequently-Asked-Questions))
 * Git
 * SQLite3 (also supports MySQL & PostgreSQL)
-* Bun (gets installed via Makefile)
 
 ## Installation
 ### Packages
