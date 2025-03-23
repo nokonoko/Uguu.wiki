@@ -16,7 +16,7 @@ For submitting issues visit [Uguu on Github](https://github.com/nokonoko/Uguu).
 Start off by installing the following packages:
 ```
 apt-get install build-essential nginx-full php8.3-fpm php8.3 sqlite3 php8.3-sqlite3 \
-php8.3-curl nodejs npm git php8.3-cli php8.3-opcache \
+php8.3-curl nodejs npm git php8.3-cli php8.3-opcache php8.3-apcu \
 php8.3-mcrypt php8.3-mysql php8.3-pgsql php8.3-zip \
 php8.3-common php8.3-readline php8.3-bcmath php8.3-common php8.3-xml
 ```
