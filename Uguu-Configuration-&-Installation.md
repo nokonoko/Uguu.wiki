@@ -9,14 +9,14 @@ For submitting issues visit [Uguu on Github](https://github.com/nokonoko/Uguu).
 * PHP/PHP-FPM-8.3 (if PHP8.3 is missing you can add the Sury PHP repo by following this [this guide](https://github.com/oerdnj/deb.sury.org/wiki/Frequently-Asked-Questions))
 * Git
 * SQLite3 (also supports MySQL & PostgreSQL)
-* NodeJS 18 (can easily be installed from [this repo](https://github.com/nodesource/distributions)) or higher and NPM.
+* Bun (gets installed via Makefile)
 
 ## Installation
 ### Packages
 Start off by installing the following packages:
 ```
 apt-get install build-essential nginx-full php8.3-fpm php8.3 sqlite3 php8.3-sqlite3 \
-php8.3-curl nodejs npm git php8.3-cli php8.3-opcache php8.3-apcu \
+php8.3-curl unzip git php8.3-cli php8.3-opcache php8.3-apcu \
 php8.3-mcrypt php8.3-mysql php8.3-pgsql php8.3-zip \
 php8.3-common php8.3-readline php8.3-bcmath php8.3-common php8.3-xml
 ```
