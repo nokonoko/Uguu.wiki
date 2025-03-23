@@ -8,7 +8,7 @@ More benchmark modes and documentation will be added in the future.
 &nbsp;
 
 ## Usage
-First you will need a working setup of Uguu, it's not recommended to run this on a production instance since it will add a lot of records to your database.
+First you will need a working setup of Uguu that's compiled using `make dev && make install-dev`.
 
 You should also disable XDebug and OPCache before running the test.
 
