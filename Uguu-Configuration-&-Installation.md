@@ -340,6 +340,7 @@ Now we just need to compile the files using our configuration, the output will b
 Simply run:
 ```
 cd /var/www/uguu/
+bun install
 make
 make install
 ```
