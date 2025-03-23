@@ -67,6 +67,18 @@ opcache.fast_shutdown=1
 
 &nbsp;
 
+### Enable APCu
+Make sure the package `php8.3-apcu` is installed, this will allow PHP to cache various key values in memory.
+
+`/etc/php/8.3/fpm/conf.d/20-apcu.ini`
+```
+extension=apcu.so
+apc.enabled=1
+apc.enable_cli=1
+```
+
+&nbsp;
+
 ### PHP-FPM Tuning
 Work in progress.
 
