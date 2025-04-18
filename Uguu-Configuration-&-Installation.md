@@ -137,6 +137,7 @@ server {
 server {
     listen           80;
     server_name      dev.uguu.se;
+    access_log       off;
     return 301       https://dev.uguu.se$request_uri;
   }
 ```
@@ -175,6 +176,7 @@ server {
 server {
     listen           80;
     server_name      files.dev.uguu.se;
+    access_log       off;
     return 301       https://files.dev.uguu.se$request_uri;
   }  
 ```
@@ -255,6 +257,7 @@ server {
 server {
     listen           80;
     server_name      dev.uguu.se;
+    access_log       off;
     return 301       https://dev.uguu.se$request_uri;
   }  
 ```
