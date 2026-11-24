@@ -354,8 +354,8 @@ make install
 In order for Uguu to delete files after they expire you will need to add a crontab entry on the root user, simply run `crontab -e` as root and add the following entry:
 
 ```
-#Run file expiration check every 1 minute
-* * * * * /usr/bin/php8.3 /var/www/uguu/dist/checkExpire.php
+#Run file expiration check every 10 minutes
+*/10 * * * * /usr/bin/php8.3 /var/www/uguu/dist/checkExpire.php
 ```
 
 ### Finish
